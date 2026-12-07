@@ -18,9 +18,9 @@ A print version is included as `chingu-brand-book.pdf` (16 pages, 1600 × 900).
 | `index.html` | The website |
 | `print.html` | The source page for the PDF brand book |
 | `chingu-brand-book.pdf` | The brand book, also linked from the site footer |
-| `css/` | `brand.css` (shared colours, fonts, stickers), `site.css` (website), `print.css` (PDF) |
-| `js/site.js` | Scroll reveals, the active section in the side nav, and videos that play only while on screen |
-| `assets/` | Images and the two animation videos |
+| `brand.css`, `site.css`, `print.css` | Shared colours, fonts and stickers; website styles; PDF styles |
+| `site.js` | Scroll reveals, the active section in the side nav, and videos that play only while on screen |
+| `img/`, `logo/`, `mascot/`, `journey/`, `packaging/`, `menu/`, `video/` | Images and the two animation videos |
 | `build-pdf.sh` | Rebuilds the PDF from `print.html` with headless Google Chrome (macOS) |
 
 It is a plain static site: no build step and no dependencies. Fonts load from Google Fonts.
